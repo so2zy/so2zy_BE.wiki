@@ -6,5 +6,4 @@
 * 주소 검색 기능이 추가되었습니다.
 
 ### API 문서화 마이그레이션
-* Swagger 에서 RestDocs으로 마이그레이션을 진행했습니다.
-jar 실행 후 `http://${host}:${port}/docs/index.html` 을 참고하세요
+* Swagger 에서 RestDocs으로 마이그레이션을 진행했습니다. jar 실행 후 `http://${host}:${port}/docs/index.html` 을 참고하세요
